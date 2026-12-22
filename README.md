@@ -8,7 +8,7 @@ Solutions Specialist en software SaaS. Convierto lo que un cliente necesita en u
 
 | Proyecto | Qué resuelve |
 | --- | --- |
-| **[FARO](https://faro.ascensofinanciero.com)** | Seguimiento de carteras de inversión. Más de 400 personas registradas en 2026. |
+| **[FARO](https://faro.ascensofinanciero.com)** | Seguimiento de carteras de inversión. Más de 400 personas registradas (diciembre de 2026). |
 | **[Turnos y vacaciones de enfermería](https://github.com/AscensoF/turnos-enfermeria)** | Genera los cuadrantes de una unidad y gestiona vacaciones, permisos y cambios de turno. |
 | **[Gestión clínica de enfermería](https://github.com/AscensoF/gestion-clinica-enfermeria)** | Reúne camas, tratamientos, balance hídrico y relevo de una planta en una pantalla. |
 | **[Libreta Obra](https://github.com/AscensoF/libreta-de-obra)** | Prepara presupuestos de reformas desde el móvil, dictando en casa del cliente. |
