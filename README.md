@@ -15,4 +15,4 @@ Solutions Specialist en software SaaS. Convierto lo que un cliente necesita en u
 
 El código de las aplicaciones es privado porque están en uso. Cada ficha explica el problema, las funciones y las decisiones de diseño.
 
-[LinkedIn](https://www.linkedin.com/in/miguel-scarabaggio/) · miguel.scarabaggio@gmail.com
+[miguelscarabaggio.com](https://miguelscarabaggio.com) · [LinkedIn](https://www.linkedin.com/in/miguel-scarabaggio/) · info@miguelscarabaggio.com
